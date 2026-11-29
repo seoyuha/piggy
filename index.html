@@ -930,7 +930,7 @@ const FIREBASE_CONFIG = {
 const TEACHER_PIN = '474afd079cfb538bf6af5c9f9f9ec555b4bf9bd81265ac3a21b47ddfbcd3cbfb';   // 교사 비밀번호의 해시값 (원문은 파일에 적지 않음)
 const CLASSES = [8, 9, 10];           // 8반, 9반, 10반
 const ONLY_GAME = 'pig';               // 'gem' 또는 'pig' 이면 한 게임만
-const DB_ROOT = "secretStrategy" + (ONLY_GAME ? "_" + ONLY_GAME : "");
+const DB_ROOT = "festival11/secretStrategy" + (ONLY_GAME ? "_" + ONLY_GAME : "");   // festival-11 데이터베이스는 festival11 폴더만 허용 → 그 안의 저금통 전용 칸에 저장
 const LS_SFX = ONLY_GAME ? "_" + ONLY_GAME : "";
 if (ONLY_GAME === 'pig') document.documentElement.classList.add('pig-solo');
 if (ONLY_GAME) document.title = ONLY_GAME === "gem" ? "비밀 보석 거래소 · Secret Gem Exchange" : "수상한 저금통 · Suspicious Piggy Bank";     // Firebase 안에서 쓰는 폴더 이름
